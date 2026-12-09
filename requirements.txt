@@ -1,0 +1,17 @@
+langchain
+langchain-core
+langchain-community
+langchain-google-genai
+langchain-anthropic
+sqlalchemy
+psycopg2-binary
+pandas
+pydantic
+pydantic-settings
+sqlglot
+plotly
+streamlit
+python-dotenv
+cachetools
+faker
+pytest
